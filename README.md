@@ -137,8 +137,8 @@ cicflowmeter.exe -i "Wi-Fi" -c traffic.csv --fields "src_ip","dst_ip","timestamp
 ## 👨‍💻 Team  
 
 This project was built by:  
+- Ammar Alrafee
 - Ahmad AbuAldahab  
-- Ammar Alrafee  
 - Mohammad Kraizem  
 
 ---
